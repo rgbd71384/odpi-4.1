@@ -24,173 +24,173 @@
 					"type": "object",
 					"description": "Root element to tie all together.",
 					"patternProperties": {
-						"^[a-z]{2}$": {
-					  	"type": "object",
-						"description": "Language-specific detail block keyed by ISO 639-1 code.",
-					"properties": {
-						"name": {
-							"type": "string",
-							"description": "The name of the product."
-						},
-						"productID": {
-							"type": "string",
-							"description": "Product identifier."
-						},
-						"visibility": {
-							"type": "string",
-							"description": "The publicity level i.e. who can see this product.",
-							"enum": [
-								"private",
-								"invitation",
-								"organisation",
-								"dataspace",
-								"public"
-							]
-						},
-						"status": {
-							"type": "string",
-							"description": "The status of the product.",
-							"enum": [
-								"announcement",
-								"draft",
-								"development",
-								"testing",
-								"acceptance",
-								"production",
-								"sunset",
-								"retired"
-							]
-						},
-						"type": {
-							"type": "string",
-							"description": "The type of the product.",
-							"enum": [
-								"raw data",
-								"derived data",
-								"dataset",
-								"reports",
-								"analytic view",
-								"3D visualisation",
-								"algorithm",
-								"decision support",
-								"automated decision-making",
-								"data-enhanced product",
-								"data-driven service",
-								"data-enabled performance",
-								"bi-directional"
-							]
-						},
-						"created": {
-							"type": "string",
-							"format": "date",
-							"description": "When product was created."
-						},
-						"updated": {
-							"type": "string",
-							"format": "date",
-							"description": "When product was last updated."
-						},
-						"valueProposition": {
-							"type": "string",
-							"description": "This is the product's value proposition.",
-							"maxLength": 512
-						},
-						"description": {
-							"type": "string",
-							"description": "The description of the product."
-						},
-						"productSeries": {
-							"type": "string",
-							"description": "A group of products in the product mix which are associated with each other and they can be obtained for the same type of customers or they are marketable for the same type of market place."
-						},
-						"categories": {
-							"type": "array",
-							"description": "Categories."
-						},
-						"standards": {
-							"type": "array",
-							"description": "Comma separated array of standards related e.g. to data content or quality, such as ISO 8000 or ISO 19131."
-						},
-						"tags": {
-							"type": "array",
-							"description": "Tags"
-						},
-						"productVersion": {
-							"type": "string",
-							"description": "The version of the data product.",
-							"examples": [
-								"v1.0.1"
-							]
-						},
-						"versionNotes": {
-							"type": "string",
-							"description": "Additional information about the version."
-						},
-						"issues": {
-							"type": "string",
-							"description": "There may be errors in the data product that require corrections. These issues will be briefly described to users, along with information about when the fixes will be implemented."
-						},
-						"contentSample": {
-							"type": "string",
-							"format": "uri",
-							"description": "Sample content of the data product, for example JSON/XML output. This sample should match the actual data product output and give the data consumer an idea what to expect. Obviously if the data product is pure service for example dashboard or algorithm, then consider providing preview version or alike"
-						},
-						"logoURL": {
-							"type": "string",
-							"format": "uri",
-							"description": "Valid URL of the logo."
-						},
-						"outputFileFormats": {
-							"type": "array",
-							"description": "Output file formats for data product."
-						},
-						"brandSlogan": {
-							"type": "string",
-							"description": "Brand related slogan."
-						},
-						"useCases": {
-							"type": "array",
-							"description": "List of Use Cases.",
-							"items": {
-								"type": "object",
-								"properties": {
-									"useCase": {
-										"type": "object",
-										"properties": {
-											"useCaseTitle": {
-												"type": "string",
-												"description": "Title of the usecase."
-											},
-											"useCaseDescription": {
-												"type": "string",
-												"description": "Brief description of the usecase."
-											},
-											"useCaseURL": {
-												"type": "string",
-												"format": "uri",
-												"description": "Valid URL of the more detailed usecase description."
-											}
-										}
-									}
-								}
-							}
-						},
-						"recommendedDataProducts": {
-							"type": "array",
-							"items": {
-								"type": "string"
-							}
-						}
-					},
-					"required": [
-						"name",
-						"productID",
-						"visibility",
-						"status",
-						"type"
-					]
-					}
-					}
+                      "^[a-z]{2}$": {
+                        "type": "object",
+                        "description": "Language-specific detail block keyed by ISO 639-1 code.",
+                        "properties": {
+                          "name": {
+                            "type": "string",
+                            "description": "The name of the product."
+                          },
+                          "productID": {
+                            "type": "string",
+                            "description": "Product identifier."
+                          },
+                          "visibility": {
+                            "type": "string",
+                            "description": "The publicity level i.e. who can see this product.",
+                            "enum": [
+                              "private",
+                              "invitation",
+                              "organisation",
+                              "dataspace",
+                              "public"
+                            ]
+                          },
+                          "status": {
+                            "type": "string",
+                            "description": "The status of the product.",
+                            "enum": [
+                              "announcement",
+                              "draft",
+                              "development",
+                              "testing",
+                              "acceptance",
+                              "production",
+                              "sunset",
+                              "retired"
+                            ]
+                          },
+                          "type": {
+                            "type": "string",
+                            "description": "The type of the product.",
+                            "enum": [
+                              "raw data",
+                              "derived data",
+                              "dataset",
+                              "reports",
+                              "analytic view",
+                              "3D visualisation",
+                              "algorithm",
+                              "decision support",
+                              "automated decision-making",
+                              "data-enhanced product",
+                              "data-driven service",
+                              "data-enabled performance",
+                              "bi-directional"
+                            ]
+                          },
+                          "created": {
+                            "type": "string",
+                            "format": "date",
+                            "description": "When product was created."
+                          },
+                          "updated": {
+                            "type": "string",
+                            "format": "date",
+                            "description": "When product was last updated."
+                          },
+                          "valueProposition": {
+                            "type": "string",
+                            "description": "This is the product's value proposition.",
+                            "maxLength": 512
+                          },
+                          "description": {
+                            "type": "string",
+                            "description": "The description of the product."
+                          },
+                          "productSeries": {
+                            "type": "string",
+                            "description": "A group of products in the product mix which are associated with each other and they can be obtained for the same type of customers or they are marketable for the same type of market place."
+                          },
+                          "categories": {
+                            "type": "array",
+                            "description": "Categories."
+                          },
+                          "standards": {
+                            "type": "array",
+                            "description": "Comma separated array of standards related e.g. to data content or quality, such as ISO 8000 or ISO 19131."
+                          },
+                          "tags": {
+                            "type": "array",
+                            "description": "Tags"
+                          },
+                          "productVersion": {
+                            "type": "string",
+                            "description": "The version of the data product.",
+                            "examples": [
+                              "v1.0.1"
+                            ]
+                          },
+                          "versionNotes": {
+                            "type": "string",
+                            "description": "Additional information about the version."
+                          },
+                          "issues": {
+                            "type": "string",
+                            "description": "There may be errors in the data product that require corrections. These issues will be briefly described to users, along with information about when the fixes will be implemented."
+                          },
+                          "contentSample": {
+                            "type": "string",
+                            "format": "uri",
+                            "description": "Sample content of the data product, for example JSON/XML output. This sample should match the actual data product output and give the data consumer an idea what to expect. Obviously if the data product is pure service for example dashboard or algorithm, then consider providing preview version or alike"
+                          },
+                          "logoURL": {
+                            "type": "string",
+                            "format": "uri",
+                            "description": "Valid URL of the logo."
+                          },
+                          "outputFileFormats": {
+                            "type": "array",
+                            "description": "Output file formats for data product."
+                          },
+                          "brandSlogan": {
+                            "type": "string",
+                            "description": "Brand related slogan."
+                          },
+                          "useCases": {
+                            "type": "array",
+                            "description": "List of Use Cases.",
+                            "items": {
+                              "type": "object",
+                              "properties": {
+                                "useCase": {
+                                  "type": "object",
+                                  "properties": {
+                                    "useCaseTitle": {
+                                      "type": "string",
+                                      "description": "Title of the usecase."
+                                    },
+                                    "useCaseDescription": {
+                                      "type": "string",
+                                      "description": "Brief description of the usecase."
+                                    },
+                                    "useCaseURL": {
+                                      "type": "string",
+                                      "format": "uri",
+                                      "description": "Valid URL of the more detailed usecase description."
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          },
+                          "recommendedDataProducts": {
+                            "type": "array",
+                            "items": {
+                              "type": "string"
+                            }
+                          }
+                        },
+                        "required": [
+                          "name",
+                          "productID",
+                          "visibility",
+                          "status",
+                          "type"
+                        ]
+                      }
+                    }
 				},
 				"contract": {
 					"type": "object",
@@ -930,98 +930,104 @@
 			}
 		},
 		"DataHolder": {
-			"type": "object",
-			"properties": {
-				"legalName": {
-					"type": "string",
-					"maxLength": 256,
-					"description": "The official name of the organization, e.g. the registered company name."
-				},
-				"businessID": {
-					"type": "string",
-					"description": "The business identifier code of the company. Often this is given to the company by authorized public sector organization managing register of businesses."
-				},
-				"contactName": {
-					"type": "string",
-					"description": "Contact person name."
-				},
-				"email": {
-					"type": "string",
-					"format": "email",
-					"description": "Email to be used in contacting the organization."
-				},
-				"taxID": {
-					"type": "string",
-					"description": "The Tax / Fiscal ID of the organization or person, e.g. the TIN in the US or the CIF/NIF in Spain."
-				},
-				"vatID": {
-					"type": "string",
-					"description": "The Value-added Tax ID of the organization or person."
-				},
-				"businessDomain": {
-					"type": "string",
-					"description": "In a data mesh architecture, data (or data product) ownership and management are distributed across self-contained business domains."
-				},
-				"logoURL": {
-					"type": "string",
-					"format": "uri",
-					"description": "The URL pointing to organisation logo."
-				},
-				"description": {
-					"type": "string",
-					"maxLength": 512,
-					"description": "The introduction to the organization. Often contains information of what the organisation does and focuses on."
-				},
-				"URL": {
-					"type": "string",
-					"format": "uri",
-					"description": "The URL of the organization's website."
-				},
-				"telephone": {
-					"type": "string",
-					"description": "The telephone number."
-				},
-				"streetAddress": {
-					"type": "string",
-					"description": "The street address."
-				},
-				"postalCode": {
-					"type": "string",
-					"description": "The postal code."
-				},
-				"addressRegion": {
-					"type": "string",
-					"description": "The region in which the locality is, and which is in the country. For example, California or another appropriate first-level Administrative division"
-				},
-				"addressLocality": {
-					"type": "string",
-					"description": "The locality in which the street address is, and which is in the region."
-				},
-				"addressCountry": {
-					"type": "string",
-					"description": "The country."
-				},
-				"aggregateRating": {
-					"type": "string",
-					"description": "The average rating based on multiple ratings or reviews."
-				},
-				"ratingCount": {
-					"type": "integer",
-					"description": "The amount of ratigns and reviews used in calculating the aggregateRating."
-				},
-				"slogan": {
-					"type": "string",
-					"maxLength": 256,
-					"description": "The slogan of the organization. This is often related to showing the brand."
-				},
-				"parentOrganization": {
-					"type": "string",
-					"description": "The larger organization that this organization is a subOrganization of, if any."
-				}
-			},
-			"required": [
-				"legalName"
-			]
+          "type": "object",
+          "patternProperties": {
+            "^[a-z]{2}$": {
+              "type": "object",
+              "description": "Language-specific detail block keyed by ISO 639-1 code.",
+              "properties": {
+                "legalName": {
+                  "type": "string",
+                  "maxLength": 256,
+                  "description": "The official name of the organization, e.g. the registered company name."
+                },
+                "businessID": {
+                  "type": "string",
+                  "description": "The business identifier code of the company. Often this is given to the company by authorized public sector organization managing register of businesses."
+                },
+                "contactName": {
+                  "type": "string",
+                  "description": "Contact person name."
+                },
+                "email": {
+                  "type": "string",
+                  "format": "email",
+                  "description": "Email to be used in contacting the organization."
+                },
+                "taxID": {
+                  "type": "string",
+                  "description": "The Tax / Fiscal ID of the organization or person, e.g. the TIN in the US or the CIF/NIF in Spain."
+                },
+                "vatID": {
+                  "type": "string",
+                  "description": "The Value-added Tax ID of the organization or person."
+                },
+                "businessDomain": {
+                  "type": "string",
+                  "description": "In a data mesh architecture, data (or data product) ownership and management are distributed across self-contained business domains."
+                },
+                "logoURL": {
+                  "type": "string",
+                  "format": "uri",
+                  "description": "The URL pointing to organisation logo."
+                },
+                "description": {
+                  "type": "string",
+                  "maxLength": 512,
+                  "description": "The introduction to the organization. Often contains information of what the organisation does and focuses on."
+                },
+                "URL": {
+                  "type": "string",
+                  "format": "uri",
+                  "description": "The URL of the organization's website."
+                },
+                "telephone": {
+                  "type": "string",
+                  "description": "The telephone number."
+                },
+                "streetAddress": {
+                  "type": "string",
+                  "description": "The street address."
+                },
+                "postalCode": {
+                  "type": "string",
+                  "description": "The postal code."
+                },
+                "addressRegion": {
+                  "type": "string",
+                  "description": "The region in which the locality is, and which is in the country. For example, California or another appropriate first-level Administrative division"
+                },
+                "addressLocality": {
+                  "type": "string",
+                  "description": "The locality in which the street address is, and which is in the region."
+                },
+                "addressCountry": {
+                  "type": "string",
+                  "description": "The country."
+                },
+                "aggregateRating": {
+                  "type": "string",
+                  "description": "The average rating based on multiple ratings or reviews."
+                },
+                "ratingCount": {
+                  "type": "integer",
+                  "description": "The amount of ratigns and reviews used in calculating the aggregateRating."
+                },
+                "slogan": {
+                  "type": "string",
+                  "maxLength": 256,
+                  "description": "The slogan of the organization. This is often related to showing the brand."
+                },
+                "parentOrganization": {
+                  "type": "string",
+                  "description": "The larger organization that this organization is a subOrganization of, if any."
+                }
+              },
+              "required": [
+                "legalName"
+              ]
+            }
+          }
 		},
 		"PaymentGateways": {
 			"type": "object",
